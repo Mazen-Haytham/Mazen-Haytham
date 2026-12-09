@@ -1,135 +1,179 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mazen%20Haytham&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=55&descSize=22" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=170&section=header&text=Mazen%20Haytham&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineer%20%7C%20Backend%20%26%20Full-Stack%20Developer&descSize=20&descAlignY=65&descColor=cbd5e1" width="100%" alt="Mazen Haytham - Software Engineer"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=700&lines=Full-Stack+Developer+%F0%9F%9A%80;React+%2B+TypeScript+Enthusiast+%E2%9A%9B%EF%B8%8F;Node.js+%2B+Spring+Boot+++ASP.NET+CORE+Backend+Dev+%F0%9F%94%A7;Microservices+%26+Clean+Architecture+%F0%9F%8F%97%EF%B8%8F;GPA+3.91+%7C+Helwan+University+%F0%9F%8E%93)](https://git.io/typing-svg)
+<br/>
 
-</div>
-
----
-
-## 💫 About Me
-
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250" alt="coding gif"/>
-
-Full-Stack Developer with hands-on experience building modern web applications. Specialized in:
-
-- 🎨 **Front-end** — React with TypeScript, Angular, Redux, Zustand
-- ⚙️ **Back-end** — Node.js, Express, Spring Boot, ASP.NET CORE , RESTful APIs
-- 🗄️ **Databases** — MongoDB, PostgreSQL, MySQL, SQL Server
-- 🏗️ **Architecture** — Clean Architecture, MVC, Microservices-Ready Design, RBAC
-- 🐳 **DevOps** — Docker, Docker Compose, Git, CI/CD
-- 🎓 **CS Student** @ Helwan University — GPA: **3.91 / 4.0**
-
-<br clear="right"/>
-
----
-
-
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://linkedin.com/in/mazen-haytham)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:mazenhaytham26@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white&style=for-the-badge)](https://github.com/Mazen-Haytham)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mazen-haytham)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mazenhaytham26@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mazen-Haytham)
 
 </div>
 
 ---
 
-## 💻 Tech Stack
+## 👋 About Me
 
-<div align="center">
+Software Engineer with production experience building and deploying scalable applications using **Node.js, ASP.NET Core, Spring Boot, and React/TypeScript**. I design REST APIs and work with **microservices and event-driven architectures**, applying **Clean Architecture, CQRS, the Saga and Transactional Outbox patterns, and Dependency Injection** to build maintainable distributed systems.
 
-### Languages
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+I deploy with **Docker** and monitor production systems with **OpenTelemetry, Grafana, and Loki**. I also have hands-on experience building and deploying Machine Learning models with **Python and FastAPI**.
 
-### Frontend
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### Backend & Infrastructure
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Spring Boot](https://img.shields.io/badge/springboot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-
-### Databases & ORMs
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
-![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white)
-
-### Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-</div>
+| | |
+|---|---|
+| 🎓 **Education** | B.Sc. Computer Science, Helwan University (Faculty of Computer and AI), 2023 - 2027 |
+| ⭐ **GPA** | **3.91 / 4.0** |
+| 💼 **Focus** | Backend engineering, distributed systems, full-stack web development |
+| 📍 **Location** | Egypt |
+| 📫 **Open to** | Software engineering internships and junior roles (Backend / Full-Stack) |
 
 ---
 
+## 🛠️ Tech Stack
 
+**Languages**
 
+<img src="https://skillicons.dev/icons?i=ts,js,java,cs,py,cpp,c,html,css&perline=9" alt="Languages"/>
 
+**Backend**
 
-## 🐍 Contribution Snake
+<img src="https://skillicons.dev/icons?i=nodejs,express,spring,dotnet&perline=9" alt="Backend"/>
 
-<div align="center">
+**Frontend**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mazen-Haytham/Mazen-Haytham/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mazen-Haytham/Mazen-Haytham/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Mazen-Haytham/Mazen-Haytham/output/github-snake.svg" />
-</picture>
+<img src="https://skillicons.dev/icons?i=react,ts,angular,redux,vite,bootstrap&perline=9" alt="Frontend"/>
 
-</div>
+**Databases and Caching**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma&perline=9" alt="Databases"/>
+
+**DevOps and Observability**
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,rabbitmq,grafana,railway,supabase,vercel&perline=9" alt="DevOps"/>
+
+**Machine Learning**
+
+<img src="https://skillicons.dev/icons?i=py,pandas,numpy,sklearn,fastapi&perline=9" alt="Machine Learning"/>
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,maven,figma&perline=9" alt="Tools"/>
+
+<details>
+<summary><b>Full skills list</b></summary>
+
+<br/>
+
+- **Backend:** Node.js, Express.js, ASP.NET Core, Web API, Spring Boot, REST APIs, EF Core
+- **Databases and Caching:** PostgreSQL, MySQL, SQL Server, MongoDB, Redis
+- **Architecture:** Clean Architecture, Modular Monolith, Microservices, Event-Driven Architecture (Saga, Outbox), CQRS, Dependency Injection, MVC, RBAC, Design Patterns, API Gateway
+- **DevOps and Observability:** Docker, Docker Compose, GitHub Actions, CI/CD, RabbitMQ, Nginx, OpenTelemetry, Grafana, Loki, Railway, Supabase
+- **Frontend:** React, TypeScript, Angular, Redux Toolkit, Zustand
+- **Machine Learning:** Python, Pandas, NumPy, scikit-learn, FastAPI, EDA, Feature Engineering, SMOTE, Model Evaluation, Hyperparameter Tuning
+- **Languages:** TypeScript, JavaScript, Java, C#, SQL, Python
+
+</details>
 
 ---
 
-## ✍️ Dev Quote of the Day
+## 💼 Experience
 
-<div align="center">
+### Backend Engineering Intern: The Egyptian Credit Bureau (i-Score)
+*Aug 2026 - Sep 2026*
+- Built backend services with **ASP.NET Core, Web API, and EF Core** on MySQL, applying **Clean Architecture and CQRS** under senior engineer guidance.
+- Explored **API Gateway** design and service-to-service communication in a microservices context, and implemented **background services** for asynchronous processing.
+- Contributed to **iTrust**, a fintech concept integrating with GOEIC, with cross-functional exposure to Product, Compliance, Risk, and Finance.
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+### Machine Learning Engineer Intern: National Telecommunication Institute (NTI)
+*Aug 2026 - Sep 2026*
+- Built and evaluated supervised models (Linear, Polynomial, Ridge, Lasso Regression, AdaBoost) using **Python, Pandas, and NumPy**, with cross-validation and hyperparameter tuning.
+- Performed data cleaning, **EDA**, and feature engineering (encoding, scaling, outlier handling).
+- Addressed class imbalance with **SMOTE** and evaluated models using Precision, Recall, F1-Score, and ROC-AUC.
+- Deployed trained models as **REST APIs with FastAPI**, containerized with Docker.
 
-</div>
+### Full-Stack Developer: Vitae
+*Apr 2026 - Jul 2026*
+- **Reduced API response time by 87%** by implementing Redis caching and distributed locking to prevent cache stampede on a production Node.js/Express backend.
+- Built and maintained a production backend (**Node.js, Express, MySQL, Redis, Docker**) following a Modular Monolith architecture.
+- Refactored a legacy codebase into a structured **Modular Monolith** with Dependency Injection, improving separation of concerns, testability, and maintainability.
+- Designed database indexes to improve query performance and scalability.
+- Implemented **OpenTelemetry, Grafana, and Loki** for centralized logging and monitoring; deployed services using Docker, Railway, and Supabase.
+
+### Full-Stack Developer Intern: Information Technology Institute (ITI)
+*Aug 2025 - Sep 2025*
+- Built full-stack applications using **Angular, TypeScript, Node.js, Express, and MongoDB**, developing and testing RESTful APIs.
+- Integrated front-end and back-end components with a focus on responsive UI and component reusability.
+
+### Full-Stack Developer Intern: Digital Egypt Pioneers Initiative (DEPI)
+*Jun 2025 - Dec 2025*
+- Built full-stack web apps using **React, TypeScript, Redux Toolkit, Zustand, Node.js, Express, and MongoDB Atlas**.
+- Designed RESTful APIs with a clean folder structure and the MVC pattern.
 
 ---
 
+## 🚀 Featured Projects
+
+> Browse all repositories on my [GitHub profile](https://github.com/Mazen-Haytham?tab=repositories).
+
+### 🛒 E-Commerce Backend: Microservices
+<img src="https://skillicons.dev/icons?i=ts,nodejs,express,postgres,prisma,rabbitmq,redis,docker" alt="E-Commerce Backend stack"/>
+
+- Decomposed a modular monolith into **microservices**, extracting Inventory into an independently deployed service with its own PostgreSQL database and Docker container.
+- Designed a **choreographed Saga** over RabbitMQ (topic exchanges) with **idempotent consumers** and a **dead-letter queue** to coordinate Order and Inventory transactions under at-least-once delivery.
+- Implemented the **Transactional Outbox pattern** to eliminate dual-write failures.
+- Built **JWT/RBAC** authentication (3 roles) and Redis-cached REST APIs for products, orders, cart, and payments, with N+1 query prevention.
+
+### 🍕 Make Your Own Pizza: Backend API
+<img src="https://skillicons.dev/icons?i=cs,dotnet,mysql,docker" alt="Pizza API stack"/>
+
+- RESTful pizza-ordering API in **ASP.NET Core (.NET 8)** following **Clean Architecture** (Domain, Application, Infrastructure, Presentation).
+- Modeled custom pizza creation, orders, and ingredient/inventory workflows with **EF Core code-first migrations** and an automated database seeder.
+- Containerized with Docker Compose and documented with **Swagger/OpenAPI**.
+
+### 🐾 PetPal Adoption: Full-Stack Platform
+<img src="https://skillicons.dev/icons?i=react,ts,cs,dotnet,redis,nginx,docker" alt="PetPal stack"/>
+
+- React/TypeScript frontend served via **Nginx** with an ASP.NET Core backend.
+- Multi-service **Docker Compose** stack (frontend, backend, SQL Server, Redis) with health checks and dependency ordering.
+- **Redis** caching for sessions and high-frequency API responses to reduce database load.
+
+### 📊 Customer Churn Prediction: End-to-End ML
+<img src="https://skillicons.dev/icons?i=py,pandas,numpy,sklearn,fastapi" alt="Churn prediction stack"/>
+
+- Full pipeline on the IBM Telco Churn dataset (7,043 customers): cleaning, EDA, and feature engineering.
+- Tuned an **AdaBoost** classifier with **SMOTE** and RandomizedSearchCV, reaching **~0.83 ROC-AUC**.
+- Deployed as a **FastAPI** REST API with a lightweight HTML/CSS/JS frontend.
+
+### 🎟️ Tickey: Ticketing Platform
+<img src="https://skillicons.dev/icons?i=java,spring,react,maven,docker" alt="Tickey stack"/>
+
+- Authentication and **RBAC** with Spring Security for role-based access.
+- **Aspect-Oriented Programming** for logging, request validation, and centralized exception handling.
+- Containerized with Docker and Docker Compose.
+
+### ✈️ Travel Agency: Booking Platform
+<img src="https://skillicons.dev/icons?i=react,ts,nodejs,express,mongodb" alt="Travel Agency stack"/>
+
+- Responsive React/TypeScript frontend with **Zustand** for global state.
+- Node.js/Express backend using MVC architecture and **MongoDB Atlas**.
+
+---
+
+## 🎓 Education
+
+**B.Sc. in Computer Science**: Helwan University, Faculty of Computer and Artificial Intelligence
+*Sep 2023 - May 2027* | **GPA: 3.91 / 4.0**
+
+---
+
+## 📫 Let's Connect
+
+I'm open to internships and junior roles in backend and full-stack engineering.
+
+- 💼 LinkedIn: [linkedin.com/in/mazen-haytham](https://linkedin.com/in/mazen-haytham)
+- 📧 Email: [mazenhaytham26@gmail.com](mailto:mazenhaytham26@gmail.com)
+
 <div align="center">
 
-[![](https://visitcount.itsvg.in/api?id=Mazen-Haytham&icon=6&color=6)](https://visitcount.itsvg.in)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=70&section=footer" width="100%" alt=""/>
 
 </div>
