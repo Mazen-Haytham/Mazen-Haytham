@@ -1,16 +1,13 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=170&section=header&text=Mazen%20Haytham&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineer%20%7C%20Backend%20%26%20Full-Stack%20Developer&descSize=20&descAlignY=65&descColor=cbd5e1" width="100%" alt="Mazen Haytham - Software Engineer"/>
-
-<br/>
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0f172a&height=190&section=header&text=Mazen%20Haytham&fontSize=54&fontColor=ffffff&fontAlignY=42&desc=Software%20Engineer%20%7C%20Backend%20and%20Full-Stack%20Developer&descSize=20&descAlignY=65&descColor=cbd5e1" width="100%" alt="Mazen Haytham - Software Engineer"/>
+ 
+ 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mazen-haytham)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mazenhaytham26@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mazen-Haytham)
-
+ 
 </div>
-
----
 
 ## 👋 About Me
 
